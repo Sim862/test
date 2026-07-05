@@ -1,0 +1,9 @@
+{
+  "dvc": {
+    "size_threshold_mb": 100
+  },
+  "project": {
+    "name": "Laser-hull-cutting",
+    "initialized_at": "2025-10-23T07:22:18.1771023Z"
+  }
+}

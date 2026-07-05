@@ -1,0 +1,8 @@
+﻿<Solution>
+  <Project Path="Enviro3.Editor.csproj" />
+  <Project Path="KriptoFX.KWS2.Core.Runtime.csproj" />
+  <Project Path="Assembly-CSharp.csproj" />
+  <Project Path="Enviro3.Runtime.csproj" />
+  <Project Path="Assembly-CSharp-Editor.csproj" />
+  <Project Path="KriptoFX.KWS2.Editor.csproj" />
+</Solution>
